@@ -53,6 +53,12 @@ if os.getenv("ANTHROPIC_BASE_URL"):
 client = Anthropic(base_url=os.getenv("ANTHROPIC_BASE_URL"))
 MODEL = os.environ["MODEL_ID"]
 
+
+class Color:
+    CYAN = "\033[36m"
+    YELLOW = "\033[33m"
+    RESET = "\033[0m"
+
 ENVIRONMENT_PROMPT = (
     "Windows: the bash tool runs through cmd.exe; use cmd.exe syntax, not Unix "
     "Bash or PowerShell syntax"
@@ -113,7 +119,7 @@ def agent_loop(messages: list):
         # Execute each tool call, collect results
         results = []
         for block in tool_calls:
-            print(f"\033[33m$ {block.input['command']}\033[0m")
+            print(f"{Color.YELLOW}$ {block.input['command']}{Color.RESET}")
             output = run_bash(block.input["command"])
             print(output[:200])
             results.append({
@@ -134,8 +140,7 @@ if __name__ == "__main__":
     history = []
     while True:
         try:
-            # \001/\002 tell Readline the ANSI escapes have zero display width.
-            query = input("\001\033[36m\002s01 >> \001\033[0m\002")
+            query = input(f"{Color.CYAN}s01 >> {Color.RESET}")
         except (EOFError, KeyboardInterrupt):
             break
         if not query.strip():

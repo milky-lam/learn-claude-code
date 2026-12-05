@@ -857,7 +857,7 @@ async def run_demo(argv):
 
 PROMPT = "\033[36ms16 >> \033[0m"
 # \001/\002 tell Readline the ANSI escapes have zero display width.
-READLINE_PROMPT = "\001\033[36m\002s16 >> \001\033[0m\002"
+READLINE_PROMPT = "\033[36ms16 >> \033[0m"
 
 
 def run_cli():

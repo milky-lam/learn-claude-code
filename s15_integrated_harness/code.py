@@ -77,7 +77,7 @@ PERSIST_THRESHOLD = 30000
 CONTINUATION_PROMPT = "Continue from the previous response. Do not repeat completed work."
 PROMPT = "\033[36ms15 >> \033[0m"
 # \001/\002 tell Readline the ANSI escapes have zero display width.
-READLINE_PROMPT = "\001\033[36m\002s15 >> \001\033[0m\002"
+READLINE_PROMPT = "\033[36ms15 >> \033[0m"
 CLI_ACTIVE = False
 
 
