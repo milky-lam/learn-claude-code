@@ -102,9 +102,9 @@ cd learn-claude-code
 python agents/s05_skill_loading.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `What skills are available?`
-2. `Load the agent-builder skill and follow its instructions`
-3. `I need to do a code review -- load the relevant skill first`
-4. `Build an MCP server using the mcp-builder skill`
+1. `有哪些可用的技能（skill）？`
+2. `加载 agent-builder 技能并按照它的说明执行`
+3. `我需要做一次代码审查——先加载相关的技能`
+4. `使用 mcp-builder 技能构建一个 MCP server`

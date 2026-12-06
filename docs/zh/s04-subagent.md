@@ -89,8 +89,8 @@ cd learn-claude-code
 python agents/s04_subagent.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `Use a subtask to find what testing framework this project uses`
-2. `Delegate: read all .py files and summarize what each one does`
-3. `Use a task to create a new module, then verify it from here`
+1. `使用子任务查一下这个项目用的是什么测试框架`
+2. `委派子任务：读取所有 .py 文件并总结每个文件的作用`
+3. `用 task 创建一个新模块，再回到主 Agent 验证它`

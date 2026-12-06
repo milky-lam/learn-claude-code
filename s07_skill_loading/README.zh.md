@@ -133,9 +133,9 @@ python s07_skill_loading/code.py
 
 试试这些 prompt：
 
-1. `What skills are available?`
-2. `Load the code-review skill and follow its instructions`
-3. `Review README.md and load the relevant skill first`
+1. `有哪些可用的技能（skill）？`
+2. `加载 code-review 技能并按照它的说明执行`
+3. `审查 README.md，先加载相关的技能`
 
 观察 system prompt 中是否只有技能目录，以及调用 `load_skill` 后是否出现完整的 `SKILL.md` 内容。
 

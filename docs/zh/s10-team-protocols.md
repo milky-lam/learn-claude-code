@@ -99,10 +99,10 @@ cd learn-claude-code
 python agents/s10_team_protocols.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `Spawn alice as a coder. Then request her shutdown.`
-2. `List teammates to see alice's status after shutdown approval`
-3. `Spawn bob with a risky refactoring task. Review and reject his plan.`
-4. `Spawn charlie, have him submit a plan, then approve it.`
+1. `创建 coder 队友 alice，然后请求她关闭退出。`
+2. `列出所有队友，查看 alice 批准关闭后的状态`
+3. `创建队友 bob 并分配一个有风险的重构任务，审查并驳回他的计划。`
+4. `创建队友 charlie，让他提交一份计划，然后批准它。`
 5. 输入 `/team` 监控状态

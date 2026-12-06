@@ -118,10 +118,10 @@ cd learn-claude-code
 python agents/s09_agent_teams.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `Spawn alice (coder) and bob (tester). Have alice send bob a message.`
-2. `Broadcast "status update: phase 1 complete" to all teammates`
-3. `Check the lead inbox for any messages`
+1. `创建队友 alice（coder）和 bob（tester），让 alice 给 bob 发一条消息。`
+2. `向所有队友广播 "状态更新：第一阶段已完成"`
+3. `检查主控（lead）收件箱里有没有新消息`
 4. 输入 `/team` 查看团队名册和状态
 5. 输入 `/inbox` 手动检查领导的收件箱

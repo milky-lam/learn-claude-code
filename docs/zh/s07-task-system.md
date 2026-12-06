@@ -125,9 +125,9 @@ cd learn-claude-code
 python agents/s07_task_system.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `Create 3 tasks: "Setup project", "Write code", "Write tests". Make them depend on each other in order.`
-2. `List all tasks and show the dependency graph`
-3. `Complete task 1 and then list tasks to see task 2 unblocked`
-4. `Create a task board for refactoring: parse -> transform -> emit -> test, where transform and emit can run in parallel after parse`
+1. `创建 3 个任务：“初始化项目”、“编写代码”、“编写测试”，让它们按顺序依次依赖。`
+2. `列出所有任务并展示依赖关系图`
+3. `完成任务 1，然后列出任务以确认任务 2 已解除阻塞`
+4. `为重构创建一个任务板：parse -> transform -> emit -> test，其中 transform 和 emit 在 parse 之后可以并行执行`

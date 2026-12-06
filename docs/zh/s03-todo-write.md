@@ -91,8 +91,8 @@ cd learn-claude-code
 python agents/s03_todo_write.py
 ```
 
-试试这些 prompt (英文 prompt 对 LLM 效果更好, 也可以用中文):
+试试这些 prompt：
 
-1. `Refactor the file hello.py: add type hints, docstrings, and a main guard`
-2. `Create a Python package with __init__.py, utils.py, and tests/test_utils.py`
-3. `Review all Python files and fix any style issues`
+1. `重构 hello.py：添加类型注解、docstring 和 main 入口保护`
+2. `创建一个 Python 包，包含 __init__.py、utils.py 和 tests/test_utils.py`
+3. `审查所有 Python 文件并修复所有代码风格问题`
